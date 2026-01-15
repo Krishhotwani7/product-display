@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product Display</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="nav-logo">EliteTech</div>
+        <div class="nav-menu">
+            <a href="phone.html">Phone</a>
+            <a href="laptop.html">Laptop</a>
+            <a href="tablet.html">Tablet</a>
+            <a href="watch.html">Watch</a>
+        </div>
+        <div class="nav-actions">
+            <button onclick="toggleDark()">🌙</button>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Innovation.</h1>
+    <h2>Experience the future.</h2>
+
+    <video autoplay muted loop>
+        <source src="Assets/s24video1.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section class="section reveal">
+    <h1>Which product is right for you?</h1>
+
+    <div class="products">
+        <div class="reveal delay-1">
+            <img src="Assets/screen.jpeg">
+            <h2>Galaxy S24 Ultra</h2>
+            <a href="phone.html" class="product-link">Learn more →</a>
+        </div>
+
+        <div class="reveal delay-2">
+            <img src="Assets/dell.png">
+            <h2>Dell XPS 16</h2>
+            <a href="laptop.html" class="product-link">Learn more →</a>
+        </div>
+
+        <div class="reveal delay-3">
+            <img src="Assets/surface.jpeg">
+            <h2>Microsoft Surface Pro 9</h2>
+            <a href="laptop.html" class="product-link">Learn more →</a>
+        </div>
+
+        <div class="reveal delay-3">
+            <img src="Assets/watchmain1.jpeg">
+            <h2>Pixel Watch 4</h2>
+            <a href="watch.html" class="product-link">Learn more →</a>
+        </div>
+    </div>
+</section>
+
+<footer>© 2026 EliteTech </footer>
+<script src="script.js"></script>
+</body>
+</html>

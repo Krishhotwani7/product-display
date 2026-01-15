@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mac Specs & Comparison</title>
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+body { background:#000; 
+    color:#fff; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; 
+    margin:0; }
+
+.navbar { display:flex; 
+    justify-content:space-between; 
+    align-items:center; 
+    padding:20px 40px; 
+    position:sticky; 
+    top:0; 
+    background:rgba(0,0,0,0.85); 
+    z-index:100; }
+.nav-logo { font-size:24px; 
+    font-weight:600; }
+.nav-menu a { margin-left:20px; 
+    color:#fff; 
+    text-decoration:none; 
+    font-weight:500; }
+.nav-menu a:hover { 
+    color:#1e90ff; }
+
+.spec-hero { padding:120px 20px 60px; 
+    text-align:center; }
+.spec-hero h1 { font-size:3rem; 
+    margin-bottom:10px; }
+.spec-hero p { font-size:1.2rem; 
+    color:#aaa; }
+
+.spec-section { max-width:1000px; 
+    margin:auto; 
+    padding:40px 20px; }
+.spec-block { display:flex; 
+    flex-direction:column; 
+    gap:10px; 
+    padding:30px 0; 
+    border-bottom:1px solid #333; }
+.spec-block h3 { font-size:1.3rem; 
+    margin-bottom:5px; }
+.spec-block p { color:#ccc; 
+    line-height:1.6; 
+    font-size:1rem; }
+
+.comparison-table { width:100%; 
+    border-collapse:collapse; 
+    margin-top:40px; 
+    font-size:0.95rem; }
+.comparison-table th, .comparison-table td { border:1px solid #555; 
+    padding:12px; 
+    text-align:center; }
+.comparison-table th { background-color:#111; 
+    font-weight:600; 
+    color:#fff; }
+.comparison-table td:first-child { text-align:left; 
+    font-weight:500; }
+.comparison-table tr:nth-child(even) td {
+     background-color:#1a1a1a; }
+
+.reveal { opacity:0; 
+    transform:translateY(20px); 
+    transition: all 0.8s ease; }
+.reveal.active { opacity:1; 
+    transform:translateY(0); }
+
+@media(max-width:700px){ .spec-block{padding:20px 0;} .comparison-table th,.comparison-table td{font-size:0.85rem; 
+padding:8px;} }
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+<div class="nav-logo">EliteTech</div>
+<div class="nav-menu">
+    <a href="laptop.html">Back</a>
+    <a href="phone.html">Phone</a>
+    <a href="tablet.html">Tablet</a>
+    <a href="watch.html">Watch</a>
+</div>
+</header>
+
+<section class="spec-hero reveal">
+<h1>DELL XPS 16</h1>
+<p>Compare models and full specs.</p>
+</section>
+
+<section class="spec-section">
+<div class="spec-block reveal">
+<h3>Chip</h3>
+<p>Intel Core I9, 8-core CPU, up to 10-core GPU</p>
+</div>
+<div class="spec-block reveal">
+<h3>Memory</h3>
+<p>8GB / 16GB Unified Memory</p>
+</div>
+<div class="spec-block reveal">
+<h3>Storage</h3>
+<p>256GB to 2TB SSD</p>
+</div>
+
+<h3 class="reveal">Compare Laptop Models</h3>
+<table class="comparison-table reveal">
+<tr>
+<th>Feature</th>
+<th>MacBook Air M2</th>
+<th>Dell XPS 16</th>
+<th>MacBook Pro 16</th>
+</tr>
+<tr><td>Chip</td><td>M2</td><td>M2 Pro</td><td>M2 Max</td></tr>
+<tr><td>CPU Cores</td><td>8</td><td>10</td><td>12</td></tr>
+<tr><td>GPU Cores</td><td>8</td><td>16</td><td>32</td></tr>
+<tr><td>RAM</td><td>8-24GB</td><td>16-32GB</td><td>32-64GB</td></tr>
+<tr><td>Battery</td><td>Up to 18h</td><td>Up to 17h</td><td>Up to 14h</td></tr>
+</table>
+</section>
+
+<footer style="text-align:center;padding:40px 0;color:#666;">© 2026 Apple-style Project</footer>
+
+<script>
+const reveals = document.querySelectorAll('.reveal');
+function revealOnLoadAndScroll(){
+    reveals.forEach(el=>{
+        const top=el.getBoundingClientRect().top;
+        if(top<window.innerHeight-50) el.classList.add('active');
+    });
+}
+window.addEventListener('load',revealOnLoadAndScroll);
+window.addEventListener('scroll',revealOnLoadAndScroll);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pixel Watch Specs & Comparison</title>
+
+<style>
+body {
+    background:#000;
+    color:#fff;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    margin:0;
+}
+
+
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    position:sticky;
+    top:0;
+    background:rgba(0,0,0,0.9);
+}
+.nav-logo { font-size:24px; font-weight:600; }
+.nav-menu a {
+    margin-left:20px;
+    color:#fff;
+    text-decoration:none;
+}
+.nav-menu a:hover { color:#2997ff; }
+
+
+.spec-hero {
+    padding:120px 20px 60px;
+    text-align:center;
+}
+.spec-hero h1 { font-size:3rem; }
+.spec-hero p { color:#a1a1a6; font-size:1.2rem; }
+
+
+.spec-section {
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+.spec-block {
+    padding:30px 0;
+    border-bottom:1px solid #333;
+}
+.spec-block h3 { font-size:1.3rem; }
+.spec-block p { color:#d2d2d7; line-height:1.7; }
+
+
+.comparison-table {
+    width:100%;
+    border-collapse:collapse;
+    margin-top:40px;
+}
+.comparison-table th,
+.comparison-table td {
+    border:1px solid #555;
+    padding:12px;
+    text-align:center;
+}
+.comparison-table th {
+    background:#111;
+}
+.comparison-table td:first-child {
+    text-align:left;
+    font-weight:500;
+}
+.comparison-table tr:nth-child(even) td {
+    background:#1a1a1a;
+}
+
+
+.reveal {
+    opacity:0;
+    transform:translateY(20px);
+    transition:all .8s ease;
+}
+.reveal.active {
+    opacity:1;
+    transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="nav-logo">EliteTexh</div>
+    <div class="nav-menu">
+        <a href="watch.html">Back</a>
+        <a href="phone.html">Phone</a>
+        <a href="laptop.html">Laptop</a>
+        <a href="tablet.html">Tablet</a>
+    </div>
+</header>
+
+<section class="spec-hero reveal">
+    <h1>Pixel Watch 4</h1>
+    <p>Your essential companion for health and fitness.</p>
+</section>
+
+<section class="spec-section">
+    <div class="spec-block reveal">
+        <h3>Health</h3>
+        <p>Heart rate monitoring, ECG, Blood Oxygen, sleep tracking</p>
+    </div>
+
+    <div class="spec-block reveal">
+        <h3>Fitness</h3>
+        <p>Advanced workout tracking, GPS, activity rings</p>
+    </div>
+
+    <div class="spec-block reveal">
+        <h3>Battery</h3>
+        <p>Up to 18 hours of all-day use</p>
+    </div>
+
+    <h3 class="reveal">Compare Watch Models</h3>
+
+    <table class="comparison-table reveal">
+        <tr>
+            <th>Feature</th>
+            <th>Series 9</th>
+            <th>Ultra 2</th>
+            <th>SE</th>
+        </tr>
+        <tr>
+            <td>Display</td>
+            <td>Always-On</td>
+            <td>Bright Always-On</td>
+            <td>Retina</td>
+        </tr>
+        <tr>
+            <td>GPS</td>
+            <td>Yes</td>
+            <td>Dual-frequency</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>Battery</td>
+            <td>18h</td>
+            <td>36h</td>
+            <td>18h</td>
+        </tr>
+        <tr>
+            <td>Water Resistance</td>
+            <td>50m</td>
+            <td>100m</td>
+            <td>50m</td>
+        </tr>
+    </table>
+</section>
+
+<footer style="text-align:center;padding:40px;color:#666;">
+© 2026 Apple-style Project
+</footer>
+
+<script>
+const reveals=document.querySelectorAll('.reveal');
+function revealNow(){
+    reveals.forEach(el=>{
+        if(el.getBoundingClientRect().top<window.innerHeight-60){
+            el.classList.add('active');
+        }
+    });
+}
+window.addEventListener('load',revealNow);
+window.addEventListener('scroll',revealNow);
+</script>
+
+</body>
+</html>
